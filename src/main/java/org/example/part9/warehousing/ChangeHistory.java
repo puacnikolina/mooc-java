@@ -4,12 +4,14 @@ import java.util.ArrayList;
 
 public class ChangeHistory {
 
+    //cuva vrednosti koliko proizvoda imamo u sklasistu - svaki proizvod ima svoju istoriju
     ArrayList<Double> history;
 
     public ChangeHistory(){
         history = new ArrayList<>();
     }
 
+    //trenutan broj proizvoda u sklasistu
     public void add(double status){
         history.add(status);
     }
